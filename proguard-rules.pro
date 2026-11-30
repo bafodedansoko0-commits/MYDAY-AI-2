@@ -1,0 +1,2 @@
+-keep class com.mydayai.app.data.local.** { *; }
+-keep class com.mydayai.app.domain.** { *; }
